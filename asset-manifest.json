@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/RandomNumberGenerator/static/css/main.394342e6.css",
+    "main.js": "/RandomNumberGenerator/static/js/main.aaed93bf.js",
+    "static/js/453.f2287895.chunk.js": "/RandomNumberGenerator/static/js/453.f2287895.chunk.js",
+    "index.html": "/RandomNumberGenerator/index.html",
+    "main.394342e6.css.map": "/RandomNumberGenerator/static/css/main.394342e6.css.map",
+    "main.aaed93bf.js.map": "/RandomNumberGenerator/static/js/main.aaed93bf.js.map",
+    "453.f2287895.chunk.js.map": "/RandomNumberGenerator/static/js/453.f2287895.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.394342e6.css",
+    "static/js/main.aaed93bf.js"
+  ]
+}
